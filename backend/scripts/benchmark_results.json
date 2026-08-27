@@ -1,0 +1,221 @@
+{
+  "summary": {
+    "num_queries": 30,
+    "accuracy_pct": 96.7,
+    "avg_latency_ms": 1607.5,
+    "p50_latency_ms": 1602.5,
+    "p95_latency_ms": 2136.2
+  },
+  "results": [
+    {
+      "question": "How many days of PTO do full-time employees accrue per year?",
+      "expected": "18 days per year, accrued at 1.5 days per month.",
+      "actual": "Full-time employees at Nimbusly accrue 18 days of PTO per calendar year [1].",
+      "latency_ms": 2174.3,
+      "correct": true
+    },
+    {
+      "question": "How much unused PTO carries over to the next year?",
+      "expected": "Up to 5 days carry over; the rest is forfeited unless state law requires otherwise.",
+      "actual": "Unused PTO carries over into the next calendar year up to a maximum of 5 days; any balance beyond 5 days is forfeited on December 31st unless local law requires otherwise [1].",
+      "latency_ms": 2378.0,
+      "correct": true
+    },
+    {
+      "question": "How many office days per week are required under the remote work policy?",
+      "expected": "At least 2 days per week, with Tuesday and Thursday as anchor days.",
+      "actual": "Employees are expected to work from a Nimbusly office at least 2 days per week [1].",
+      "latency_ms": 2131.6,
+      "correct": true
+    },
+    {
+      "question": "What is the annual home office stipend after the first year?",
+      "expected": "$150 per year (after a one-time $500 stipend for new hires).",
+      "actual": "The annual home office stipend after the first year is $150 [1].",
+      "latency_ms": 1853.6,
+      "correct": true
+    },
+    {
+      "question": "What percentage of the 401k contribution does the company match?",
+      "expected": "100% match up to 4% of base salary, with immediate vesting.",
+      "actual": "The company matches 100% of employee contributions up to 4% of base salary for the 401(k) plan [1].",
+      "latency_ms": 1729.8,
+      "correct": true
+    },
+    {
+      "question": "How many weeks of paid parental leave are offered?",
+      "expected": "16 weeks of fully paid parental leave after 6 months of tenure.",
+      "actual": "Employees are offered 16 weeks of fully paid parental leave after 6 months of tenure [1].",
+      "latency_ms": 1681.2,
+      "correct": true
+    },
+    {
+      "question": "What is the gift value threshold that must be disclosed under the code of conduct?",
+      "expected": "Gifts over $100 must be disclosed to a manager.",
+      "actual": "The gift value threshold that must be disclosed under the code of conduct is $100. Employees may not accept gifts from vendors or customers valued over this amount without disclosing them to their manager [1].",
+      "latency_ms": 2052.1,
+      "correct": true
+    },
+    {
+      "question": "How often does Nimbusly run formal performance reviews?",
+      "expected": "Twice a year, in June and December.",
+      "actual": "Nimbusly runs formal performance reviews twice a year, in June and December [1].",
+      "latency_ms": 1695.7,
+      "correct": true
+    },
+    {
+      "question": "How quickly must an on-call engineer acknowledge a SEV1 page?",
+      "expected": "Within 5 minutes.",
+      "actual": "An on-call engineer must acknowledge a SEV1 page within 5 minutes [1].",
+      "latency_ms": 1740.8,
+      "correct": true
+    },
+    {
+      "question": "How soon after a SEV1 or SEV2 incident is a postmortem required?",
+      "expected": "Within 3 business days.",
+      "actual": "A postmortem is required within 3 business days of any SEV1 or SEV2 resolution [1].",
+      "latency_ms": 1799.7,
+      "correct": true
+    },
+    {
+      "question": "What is the canary rollout strategy for production deploys?",
+      "expected": "5% of traffic for 10 minutes, then 25% for 10 minutes, then 100%, with automatic rollback on error/latency thresholds.",
+      "actual": "The canary rollout strategy for production deploys involves deploying 5% of traffic for 10 minutes, then increasing to 25% for another 10 minutes, and finally moving to 100%. There is an automatic rollback if error rates exceed 1% above baseline or if p99 latency exceeds 2x baseline during any stage [1].",
+      "latency_ms": 2136.2,
+      "correct": true
+    },
+    {
+      "question": "How many PR approvals are required for changes to authentication or billing code?",
+      "expected": "2 approvals.",
+      "actual": "Two approvals are required for changes touching billing or authentication code before merging a pull request [1].",
+      "latency_ms": 1515.9,
+      "correct": true
+    },
+    {
+      "question": "What is the minimum test coverage threshold enforced by CI?",
+      "expected": "80%.",
+      "actual": "The minimum test coverage threshold enforced by CI is 80% [1].",
+      "latency_ms": 1570.9,
+      "correct": true
+    },
+    {
+      "question": "How much is the weekly stipend for primary on-call?",
+      "expected": "$300 per week.",
+      "actual": "The weekly stipend for primary on-call is $300 [1].",
+      "latency_ms": 1442.8,
+      "correct": true
+    },
+    {
+      "question": "How often are production database snapshots taken?",
+      "expected": "Every 6 hours, retained 14 days, plus a daily snapshot retained 90 days.",
+      "actual": "Production PostgreSQL databases take automated snapshots every 6 hours [1].",
+      "latency_ms": 1649.7,
+      "correct": false
+    },
+    {
+      "question": "What is the API rate limit for the Pro tier?",
+      "expected": "1,000 requests per minute.",
+      "actual": "The API rate limit for the Pro tier is 1,000 requests per minute [1].",
+      "latency_ms": 1625.7,
+      "correct": true
+    },
+    {
+      "question": "What is the minimum password length required for employee accounts?",
+      "expected": "14 characters.",
+      "actual": "The minimum password length required for employee accounts is 14 characters [1].",
+      "latency_ms": 1354.2,
+      "correct": true
+    },
+    {
+      "question": "How long can standing production AWS access last before it expires?",
+      "expected": "A maximum of 8 hours.",
+      "actual": "Standing production access is granted for a maximum of 8 hours before automatically expiring and requiring re-authorization [1].",
+      "latency_ms": 1216.7,
+      "correct": true
+    },
+    {
+      "question": "What encryption standard is required for data at rest classified as Restricted?",
+      "expected": "AES-256.",
+      "actual": "The encryption standard required for data at rest classified as Restricted is AES-256 [2].",
+      "latency_ms": 1138.1,
+      "correct": true
+    },
+    {
+      "question": "How long does a Tier 1 vendor security review typically take?",
+      "expected": "About 10 business days.",
+      "actual": "A Tier 1 vendor security review typically takes 10 business days [2].",
+      "latency_ms": 1532.1,
+      "correct": true
+    },
+    {
+      "question": "Within how many hours does Nimbusly notify customers after confirming a security incident involving their data?",
+      "expected": "Within 72 hours.",
+      "actual": "Nimbusly notifies affected customers within 72 hours of confirmation if an incident involves customer data [2].",
+      "latency_ms": 1123.0,
+      "correct": true
+    },
+    {
+      "question": "How much does the Pro tier cost per month if billed monthly?",
+      "expected": "$49 per month.",
+      "actual": "The Pro tier costs $49 per month if billed monthly [2].",
+      "latency_ms": 1176.0,
+      "correct": true
+    },
+    {
+      "question": "What uptime SLA does the Business tier include?",
+      "expected": "99.95% uptime SLA.",
+      "actual": "The Business tier includes a 99.95% uptime SLA [2].",
+      "latency_ms": 1176.3,
+      "correct": true
+    },
+    {
+      "question": "Which SAML providers does Nimbusly have pre-built SSO integrations for?",
+      "expected": "Okta, Azure AD, Google Workspace, and OneLogin.",
+      "actual": "Nimbusly has pre-built SSO integrations for Okta, Azure AD, Google Workspace, and OneLogin [1].",
+      "latency_ms": 1408.9,
+      "correct": true
+    },
+    {
+      "question": "How long are OAuth access tokens valid for?",
+      "expected": "1 hour.",
+      "actual": "OAuth access tokens are valid for 1 hour [1].",
+      "latency_ms": 1579.2,
+      "correct": true
+    },
+    {
+      "question": "How long is a data export download link valid?",
+      "expected": "7 days.",
+      "actual": "The data export download link is valid for 7 days before the export is deleted [2].",
+      "latency_ms": 1323.7,
+      "correct": true
+    },
+    {
+      "question": "How long is workspace data retained after downgrading to the Free tier?",
+      "expected": "90 days.",
+      "actual": "Workspace data is retained for 90 days after downgrading to the Free tier [1].",
+      "latency_ms": 1456.0,
+      "correct": true
+    },
+    {
+      "question": "Where is Nimbusly's headquarters located?",
+      "expected": "Austin, Texas.",
+      "actual": "Nimbusly's headquarters is located in Austin, Texas [1].",
+      "latency_ms": 1180.8,
+      "correct": true
+    },
+    {
+      "question": "Which office serves as Nimbusly's EU hub for GDPR compliance purposes?",
+      "expected": "Lisbon, Portugal.",
+      "actual": "The office that serves as Nimbusly's EU hub for GDPR compliance purposes is located in Lisbon, Portugal [1].",
+      "latency_ms": 1736.9,
+      "correct": true
+    },
+    {
+      "question": "What is the daily meal reimbursement limit while traveling for business?",
+      "expected": "Up to $75 per day.",
+      "actual": "The daily meal reimbursement limit while traveling for business is up to $75/day without itemized receipts required for meals under $25; itemized receipts are required for meals above that amount [1].",
+      "latency_ms": 1644.2,
+      "correct": true
+    }
+  ]
+}

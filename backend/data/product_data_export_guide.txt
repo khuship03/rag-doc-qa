@@ -1,0 +1,13 @@
+Data Export Guide — Nimbusly
+
+Workspace admins can export all workspace data (documents, user list, activity logs) at any time via Admin Settings > Data Export, or programmatically via the `/v1/export` API endpoint.
+
+Export Formats: Exports are generated as a single ZIP archive containing CSV files for structured data (users, activity logs) and the original file format for documents. JSON export is available on Business and Enterprise tiers for customers who need to preserve nested metadata.
+
+Processing Time: Exports for workspaces under 10 GB typically complete within 5 minutes. Larger exports are processed asynchronously; the admin receives an email with a download link when ready, valid for 7 days before the export is deleted.
+
+Rate Limits: The export endpoint is limited to 10 requests/minute per the API Rate Limiting Policy, since export generation is resource-intensive.
+
+Scheduled Exports: Enterprise customers can configure automatic recurring exports (daily, weekly, or monthly) delivered to an S3 bucket they control, configured in Admin Settings > Data Export > Scheduled Exports.
+
+GDPR Data Portability: Individual users can request their own personal data export (separate from the workspace-level export) at any time via account settings, fulfilling GDPR Article 20 data portability requirements. These requests are processed within 30 days as required by law, though in practice they complete within 24 hours.

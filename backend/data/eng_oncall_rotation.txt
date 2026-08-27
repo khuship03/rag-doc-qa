@@ -1,0 +1,13 @@
+On-Call Rotation Policy — Nimbusly Engineering
+
+Each engineering team maintains its own primary and secondary on-call rotation in PagerDuty, typically 1 week long, rotating every Wednesday at 10 AM local time to avoid weekend handoffs.
+
+Compensation: On-call engineers receive a flat $300 stipend per week of primary on-call, paid via payroll the following pay period. Secondary on-call does not receive a stipend but counts toward the rotation fairness calculation.
+
+Rotation Eligibility: Engineers must complete the on-call training checklist and shadow at least one full rotation before being added to the primary rotation. New hires typically join the rotation after 60-90 days.
+
+Time Off From On-Call: Engineers can swap on-call shifts with a teammate at any time by updating the PagerDuty schedule directly; no manager approval is needed for swaps. Engineers may request to be excluded from a rotation for planned PTO by flagging it to their EM at least 2 weeks in advance.
+
+After-Hours Pages: If an engineer is paged outside of business hours and the incident takes longer than 1 hour to resolve, they are entitled to take equivalent comp time the following business day with manager approval.
+
+Escalation Policy: Unacknowledged pages escalate from primary to secondary after 5 minutes, and from secondary to the Engineering Manager after another 10 minutes.

@@ -1,0 +1,11 @@
+Vendor Security Review Policy — Nimbusly Inc.
+
+Any new third-party vendor or SaaS tool that will store, process, or access Nimbusly or customer data must complete a Security Review before purchase or adoption, initiated by filing a request at security.nimbusly.com/vendor-review.
+
+Review Tiers: Vendors are assessed based on data sensitivity. Tier 1 (touches Restricted data, e.g., customer PII) requires a full review: SOC 2 Type II report, a completed security questionnaire, and Security team sign-off — typical turnaround is 10 business days. Tier 2 (touches Confidential/Internal data) requires a lightweight questionnaire only, turnaround 3 business days. Tier 3 (Public data only, e.g., a scheduling tool with no company data) is self-serve with no formal review.
+
+Required Documentation: Tier 1 vendors must provide evidence of encryption at rest and in transit, a documented incident response process, and (for vendors processing EU customer data) a signed Data Processing Agreement (DPA) covering GDPR obligations.
+
+Annual Re-Review: All Tier 1 vendors are re-reviewed annually, and any vendor that experiences a publicly disclosed breach is re-reviewed immediately regardless of the annual schedule.
+
+Existing Vendor Changes: If an already-approved vendor announces a material change (e.g., a new subprocessor, a change in data residency), the requesting team must notify Security within 5 business days of becoming aware.

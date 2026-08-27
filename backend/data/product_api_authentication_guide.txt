@@ -1,0 +1,13 @@
+API Authentication Guide — Nimbusly
+
+Nimbusly's API supports two authentication methods: API keys and OAuth 2.0.
+
+API Keys: Generated in Admin Settings > API Keys, scoped to a single workspace. Keys are shown only once at creation time; if lost, they must be revoked and regenerated. API keys should be passed in the `Authorization: Bearer <key>` header, not as a query parameter, to avoid leaking keys in server logs.
+
+OAuth 2.0: Recommended for third-party integrations acting on behalf of a user. Nimbusly supports the Authorization Code flow with PKCE. Registered OAuth apps receive a client ID and client secret from the Developer Portal; access tokens expire after 1 hour and refresh tokens are valid for 90 days of inactivity.
+
+Scopes: Both API keys and OAuth tokens are scoped to specific permissions (`read:documents`, `write:documents`, `read:users`, `admin:workspace`, etc.). Requests using a token without the required scope receive HTTP 403 with an error body indicating the missing scope.
+
+Key Rotation: Nimbusly recommends rotating API keys every 90 days. Enterprise customers can enable an automatic key expiration policy that forces rotation.
+
+Webhook Signing: Outbound webhooks are signed with HMAC-SHA256 using a per-endpoint signing secret, included in the `X-Nimbusly-Signature` header, so receivers can verify payload authenticity before processing.

@@ -1,0 +1,14 @@
+Mission and Values — Nimbusly Inc.
+
+Mission: Nimbusly's mission is to make organizational knowledge instantly findable, so no one wastes time re-answering a question someone already answered.
+
+Founded in 2021, Nimbusly builds document search and Q&A tools for mid-market and enterprise teams, serving customers across 40+ countries as of the most recent fiscal year.
+
+Values:
+1. Default to Transparency — internal metrics, roadmaps, and decisions are shared broadly by default; information is siloed only when there's a specific reason (legal, security, or personnel-related).
+2. Customer Time is Sacred — every feature should save customers more time than it costs them to learn.
+3. Disagree, Then Commit — debate decisions openly, but once a decision is made, execute on it fully even if you disagreed.
+4. Write It Down — decisions and context belong in a shared document, not only in someone's head or a single Slack thread.
+5. Bias Toward Shipping — prefer shipping a smaller version and iterating with real user feedback over a long design cycle for a "perfect" first version.
+
+These values are referenced explicitly during the hiring process, performance reviews, and leveling decisions.

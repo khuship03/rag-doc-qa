@@ -1,0 +1,13 @@
+Expense Reimbursement Policy — Nimbusly Inc.
+
+All business expenses are submitted through Expensify within 30 days of the expense being incurred; expenses submitted after 60 days require VP approval and may be denied.
+
+Approval Thresholds: Expenses under $100 are auto-approved if they match a pre-approved category (meals, software, office supplies). Expenses between $100 and $1,000 require manager approval. Expenses over $1,000 require both manager and Finance approval.
+
+Meals: Individual meals while traveling for business are reimbursed up to $75/day without itemized receipts required under $25 per meal; itemized receipts are required above that. Client meals are reimbursed at actual cost with a business justification note (attendees and purpose).
+
+Software and Subscriptions: Individual software purchases under $50/month are auto-approved through Expensify's "Software" category. Anything recurring above that, or any tool that will store company data, must first go through the Vendor Security Review process before purchase.
+
+Reimbursement Timeline: Approved expenses are reimbursed in the next payroll cycle, typically within 5-10 business days of approval.
+
+Non-Reimbursable Items: Nimbusly does not reimburse alcohol for solo meals, personal entertainment, traffic/parking fines, or upgrades to first/business class travel without prior VP approval.

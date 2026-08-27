@@ -1,0 +1,13 @@
+Incident Response Runbook — Nimbusly Engineering
+
+Severity Levels: SEV1 (complete outage or data loss, customer-facing), SEV2 (major feature degraded, partial outage), SEV3 (minor bug, workaround exists), SEV4 (cosmetic, no customer impact).
+
+On-Call Response: The on-call engineer must acknowledge a PagerDuty page within 5 minutes for SEV1/SEV2 and within 30 minutes for SEV3/SEV4. If not acknowledged within the window, PagerDuty escalates to the secondary on-call, then to the Engineering Manager.
+
+Incident Commander: For any SEV1, the on-call engineer immediately opens an incident channel (#incident-<date>) in Slack and assumes Incident Commander (IC) duties until a more senior engineer takes over. The IC's job is coordination, not necessarily fixing the issue directly.
+
+Communication: Customer-facing status updates are posted to status.nimbusly.com within 15 minutes of a SEV1 being declared, and updated at least every 30 minutes until resolution. The IC is responsible for keeping the internal incident channel updated even if there's no new information ("still investigating" counts).
+
+Postmortems: A blameless postmortem document is required within 3 business days of any SEV1 or SEV2 resolution, using the template in Confluence. Postmortems must include a timeline, root cause, and at least 2 concrete action items with owners and due dates. Action items are tracked in Jira under the POSTMORTEM project.
+
+Rollback Authority: Any engineer may trigger a rollback of a recent deploy during an active SEV1/SEV2 without needing approval, using `deploy rollback <service>`.

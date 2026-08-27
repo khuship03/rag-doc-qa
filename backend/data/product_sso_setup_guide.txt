@@ -1,0 +1,13 @@
+SSO / SAML Setup Guide — Nimbusly
+
+SSO is available on the Business and Enterprise tiers. Nimbusly supports SAML 2.0 and is pre-integrated with Okta, Azure AD, Google Workspace, and OneLogin; any other SAML 2.0-compliant identity provider is also supported via manual configuration.
+
+Setup Steps: 1) In Nimbusly Admin Settings > Security, generate a new SAML configuration to get Nimbusly's Assertion Consumer Service (ACS) URL and Entity ID. 2) Create a new SAML application in your identity provider using those values. 3) Upload your identity provider's metadata XML (or manually enter the SSO URL, Entity ID, and X.509 certificate) back into Nimbusly. 4) Map at minimum the `email` attribute; `first_name`, `last_name`, and `groups` are optional but recommended for automatic role provisioning.
+
+Just-In-Time (JIT) Provisioning: When enabled, users who successfully authenticate via SSO but don't yet have a Nimbusly account are automatically created with the default "Member" role. JIT provisioning can be restricted to specific email domains.
+
+Enforcing SSO: Admins can require SSO-only login for their workspace, which disables password-based login for all non-owner accounts. At least one workspace owner must retain a password-based login as a break-glass fallback.
+
+Testing: Nimbusly provides a "Test Connection" button that performs a full SAML handshake without affecting real users, and returns the raw SAML response for debugging attribute mapping issues.
+
+Typical setup time is 15-30 minutes; Nimbusly support can assist live for Enterprise customers on request.

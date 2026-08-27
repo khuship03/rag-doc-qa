@@ -1,0 +1,13 @@
+Equipment Policy — Nimbusly Inc.
+
+New employees select a laptop (MacBook Pro 14" or Dell XPS 15) during onboarding, provisioned by IT and shipped to arrive before their start date for remote hires, or waiting at their desk for office-based hires.
+
+Refresh Cycle: Laptops are refreshed every 3 years, or sooner if a hardware issue can't be economically repaired. Engineers may request an earlier refresh with manager approval if their workload requires it (e.g., ML engineers needing more RAM/GPU access).
+
+Peripherals: Employees can request a monitor, keyboard, mouse, headset, and webcam at no cost through the IT equipment portal; a second monitor is available on request without special approval.
+
+Loss or Damage: Accidental damage to company equipment is covered by Nimbusly's device insurance with no employee cost for the first incident in a rolling 3-year period; a second incident in that window requires the employee to cover a $100 deductible.
+
+Offboarding Equipment Return: Departing employees must return all company equipment within 10 business days of their last day, using the prepaid shipping label provided by IT. Unreturned equipment after 30 days may be deducted from the final paycheck where permitted by local law.
+
+BYOD: Personal devices may access email and Slack via mobile device management (MDM) enrollment but may never access the production AWS console or the internal admin tools.

@@ -1,0 +1,11 @@
+Database Backup and Retention Policy — Nimbusly Engineering
+
+All production PostgreSQL databases take automated snapshots every 6 hours, retained for 14 days, plus a daily snapshot retained for 90 days for point-in-time recovery needs.
+
+Cross-Region Replication: Production databases replicate asynchronously to a standby in a secondary AWS region (us-west-2) with a target replication lag under 5 seconds. Failover to the standby is a manual decision made by the Data Platform on-call, typically completed within 15 minutes for a full region failover.
+
+Backup Testing: The Data Platform team performs a full restore-from-backup drill quarterly to verify backup integrity, documenting restore time in the internal wiki. The current benchmark restore time for the largest production database is approximately 40 minutes.
+
+Data Retention for Deleted Accounts: When a customer deletes their account, their data is soft-deleted immediately (hidden from the application) and hard-deleted from primary storage after 30 days. Backups containing that data age out naturally per the standard 90-day backup retention window.
+
+Access to Backups: Only members of the Data Platform team have direct access to backup snapshots. Any restore to a non-production environment (e.g., for debugging) requires a ticket approved by the Data Platform lead and must use anonymized/masked customer data.

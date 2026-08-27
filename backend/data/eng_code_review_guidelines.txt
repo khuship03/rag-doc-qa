@@ -1,0 +1,13 @@
+Code Review Guidelines — Nimbusly Engineering
+
+Every pull request requires at least 1 approval before merging, and 2 approvals for changes touching billing, authentication, or the public API. The author cannot approve their own PR.
+
+Review Turnaround: Reviewers are expected to provide an initial review within 1 business day. If a PR is blocking a release, the author should tag it "urgent" and ping the reviewer directly rather than waiting.
+
+What to Look For: Reviewers should focus on correctness, test coverage, and whether the change matches its stated intent — not personal style preferences already covered by the linter. Nimbusly's linter (eslint + ruff) auto-fixes formatting issues on commit via a pre-commit hook, so style nitpicks in review are discouraged.
+
+Test Coverage: New logic must include unit tests; PRs that decrease overall test coverage below 80% (measured by the CI coverage gate) will fail CI automatically. Bug fixes should include a regression test that fails without the fix.
+
+Large PRs: PRs over 400 changed lines should generally be split into smaller, independently reviewable pieces unless the change is mechanical (e.g., a rename across the codebase).
+
+Draft PRs: Engineers are encouraged to open draft PRs early for design feedback before the implementation is complete, marked clearly with "[WIP]" in the title.

@@ -1,0 +1,11 @@
+Subscription Cancellation Policy — Nimbusly
+
+Workspace owners can cancel a paid subscription at any time via Admin Settings > Billing > Cancel Subscription. Cancellation takes effect at the end of the current billing period; Nimbusly does not offer prorated refunds for mid-cycle cancellations, except where required by local consumer protection law.
+
+Downgrade to Free: After cancellation, the workspace automatically downgrades to the Free tier at the end of the billing period rather than being deleted. If the workspace exceeds Free tier limits (e.g., more than 3 team members), it becomes read-only until the owner either upgrades again or manually reduces usage below the Free tier limits.
+
+Data Retention After Cancellation: Workspace data is retained for 90 days after downgrade to Free, giving the customer time to export data or resubscribe without data loss. After 90 days, data exceeding Free tier limits is permanently deleted.
+
+Annual Plan Cancellations: Annual plans can be cancelled at any time but are non-refundable for the remainder of the contract term, except within the first 14 days of initial purchase, which are covered by Nimbusly's money-back guarantee.
+
+Reactivation: A cancelled workspace can be reactivated by any former admin at any time within the 90-day retention window, restoring full access to previously retained data immediately upon payment.

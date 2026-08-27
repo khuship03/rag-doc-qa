@@ -1,0 +1,13 @@
+Deployment Process — Nimbusly Engineering
+
+Nimbusly deploys to production via a trunk-based workflow. All changes merge to `main` after passing CI (unit tests, lint, and a required code review approval) and are automatically deployed to staging.
+
+Production deploys require a manual "promote" action in the internal deploy tool (deploy.nimbusly.com) and are restricted to business hours (9 AM - 5 PM local, Monday-Thursday) except for urgent fixes. Friday deploys are discouraged but not blocked; any Friday or weekend deploy requires a second engineer's sign-off in the #deploys channel.
+
+Canary Rollouts: Production deploys use a canary strategy — 5% of traffic for 10 minutes, then 25% for 10 minutes, then 100%, with automatic rollback if error rates exceed 1% above baseline or p99 latency exceeds 2x baseline during any stage.
+
+Feature Flags: New functionality should be shipped behind a LaunchDarkly feature flag whenever the change affects customer-facing behavior, so it can be disabled without a redeploy.
+
+Database Migrations: Schema migrations must be backward-compatible with the previous application version and are reviewed separately by a member of the Data Platform team before merge. Destructive migrations (column/table drops) require a 2-week deprecation window.
+
+Hotfixes: Critical production bugs may bypass the canary stages with Engineering Manager approval, going directly to 100% after passing CI.

@@ -1,0 +1,11 @@
+Data Classification Policy — Nimbusly Inc.
+
+Nimbusly classifies data into four tiers: Public, Internal, Confidential, and Restricted.
+
+Public data (marketing materials, published blog posts) may be shared freely. Internal data (roadmaps, internal metrics) is limited to employees and contractors under NDA. Confidential data (customer contracts, unreleased financials) requires a documented business need to access and is logged. Restricted data (customer PII, payment card data, authentication credentials) has the strictest controls: access requires manager and Security team approval, is logged and reviewed monthly, and must be encrypted both at rest (AES-256) and in transit (TLS 1.2+).
+
+Customer PII Handling: Restricted customer data may never be exported to a personal device, personal email, or copied into a non-approved SaaS tool. Any new SaaS tool that will touch Restricted data must go through Security Review (see the Vendor Security Review policy) before adoption.
+
+Data Retention: Restricted data tied to a customer account is retained only as long as the customer relationship is active, plus 30 days, except where law requires longer retention (e.g., financial records retained 7 years).
+
+Marking Requirements: Documents and datasets containing Confidential or Restricted data must be labeled accordingly in the filename or document header (e.g., "[RESTRICTED]") and stored only in approved systems (Google Drive with restricted sharing, the production database, or the data warehouse with row-level access controls).

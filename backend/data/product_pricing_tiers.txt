@@ -1,0 +1,13 @@
+Pricing Tiers — Nimbusly
+
+Free Tier: $0/month. Includes 1 workspace, up to 3 team members, 1,000 API calls/month, and community support only. No SLA.
+
+Pro Tier: $49/month per workspace (billed monthly) or $39/month billed annually. Includes up to 25 team members, 100,000 API calls/month, email support with a 1 business day response target, and 99.9% uptime SLA.
+
+Business Tier: $199/month per workspace (billed monthly) or $159/month billed annually. Includes unlimited team members, 1,000,000 API calls/month, priority support with a 4-hour response target during business hours, SSO/SAML support, and 99.95% uptime SLA.
+
+Enterprise Tier: Custom pricing, contract-based (annual only). Includes custom API rate limits, a dedicated Customer Success Manager, a 99.99% uptime SLA with financial credits for breaches, custom data retention terms, and optional single-tenant deployment.
+
+Overage Charges: Pro and Business tiers that exceed their monthly API call allowance are charged $0.50 per additional 1,000 calls, billed the following month. Overage charges do not apply to the Free tier; Free tier requests are simply rejected with HTTP 429 once the monthly cap is hit.
+
+Downgrades: Downgrading a workspace takes effect at the start of the next billing cycle; any data or team members exceeding the new tier's limits must be reduced manually by the account owner before the downgrade completes, or the downgrade is blocked.

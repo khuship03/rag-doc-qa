@@ -1,0 +1,13 @@
+Security Incident Disclosure Policy — Nimbusly Inc.
+
+Nimbusly defines a "security incident" as any confirmed unauthorized access to, or disclosure of, Confidential or Restricted data, or any compromise of production systems.
+
+Internal Escalation: Any employee who suspects a security incident must report it immediately to security@nimbusly.com or the #security-incidents Slack channel — there is no minimum confidence threshold; false alarms are always preferred over delayed reporting.
+
+Customer Notification: If an incident is confirmed to involve customer data, Nimbusly notifies affected customers within 72 hours of confirmation, consistent with GDPR's notification requirement, even for customers not in the EU. Notification includes what data was affected, when the incident occurred, and remediation steps taken.
+
+Regulatory Notification: For incidents involving EU customer data, Nimbusly's Data Protection Officer notifies the relevant supervisory authority within 72 hours as required by GDPR Article 33. For incidents involving California residents' data, notification follows the CCPA's "without unreasonable delay" standard.
+
+Public Disclosure: Nimbusly publishes a public incident summary on trust.nimbusly.com for any incident that met the customer notification threshold, typically within 7 days of the incident being resolved, after Legal review.
+
+Post-Incident: Every confirmed security incident receives a full postmortem (see the Incident Response Runbook) and a follow-up review by the Security team 30 days later to confirm all remediation action items were completed.

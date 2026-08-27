@@ -1,0 +1,11 @@
+Paid Time Off (PTO) Policy — Nimbusly Inc.
+
+Full-time employees at Nimbusly accrue 18 days of PTO per calendar year, credited at a rate of 1.5 days per month worked. PTO accrual begins on an employee's first day of employment, but new hires may not use accrued PTO during their first 30 days.
+
+Unused PTO carries over into the next calendar year up to a maximum of 5 days; any balance beyond 5 days is forfeited on December 31st unless local law requires otherwise. Employees in California and Illinois are exempt from the forfeiture cap because those states treat accrued PTO as earned wages.
+
+Employees must request PTO through the Workday portal at least 5 business days in advance for absences longer than 2 days. Same-day sick leave does not require advance notice, but employees should notify their manager via Slack before their normal start time.
+
+Upon termination or resignation, Nimbusly pays out 100% of unused, accrued PTO in the employee's final paycheck.
+
+Managers are responsible for approving or denying PTO requests within 2 business days. If a request is not addressed within that window, it is auto-approved by the system.
